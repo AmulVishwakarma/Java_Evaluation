@@ -4,9 +4,9 @@ import q1_1.Library;
 
 public class Student extends Library{
 	public static void main(String[] args) {
-		Library library = new Library();
-		System.out.println(library.name);
-		System.out.println(library.address);
+		Student student = new Student();
+		System.out.println(student.name);
+		System.out.println(student.address);
 	}
 }
 
