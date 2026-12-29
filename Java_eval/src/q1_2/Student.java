@@ -1,7 +1,6 @@
 package q1_2;
 
 import q1_1.Library;
-
 public class Student extends Library{
 	public static void main(String[] args) {
 		Student student = new Student();
